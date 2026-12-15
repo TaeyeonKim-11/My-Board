@@ -1,0 +1,95 @@
+/* 전체 페이지 기본 디자인 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #263449;
+    margin: 0;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+/* 제목 */
+h1 {
+    color: #183153;
+    font-size: 30px;
+}
+
+h2 {
+    color: #24466b;
+}
+
+/* 구분선 */
+hr {
+    border: 0;
+    border-top: 1px solid #dce4ef;
+    margin: 25px 0;
+}
+
+/* 링크 */
+a {
+    color: #315f9c;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #173b69;
+    text-decoration: underline;
+}
+
+/* 입력창 */
+input, textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* 버튼 */
+button {
+    background-color: #24466b;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #173153;
+}
+
+/* 게시판 테이블 */
+table {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+}
+
+th, td {
+    border-bottom: 1px solid #dce4ef;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #e8eff8;
+    color: #183153;
+}
+
+/* 입력 영역 */
+form {
+    margin-top: 15px;
+}
+
+/* 게시글 내용 */
+textarea {
+    min-height: 200px;
+    resize: vertical;
+}
